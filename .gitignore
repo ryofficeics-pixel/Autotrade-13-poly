@@ -1,0 +1,25 @@
+# secrets / local state — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+data/
+*.db
+*.db-wal
+*.db-shm
+# python / node
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# editors / OS
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
